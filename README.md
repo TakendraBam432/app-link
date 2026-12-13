@@ -1,5 +1,2 @@
 # app-link
-https://h6kx5qc2-4444.inc1.devtunnels.ms/
-
-
-5dbc220fec858c.app.lhr.l
+https://xmvsv-2407-54c0-1b2e-7536-61a0-18b1-e94c-9d0a.free.pinggy.net/
